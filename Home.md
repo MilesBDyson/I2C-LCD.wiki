@@ -6,5 +6,5 @@
 | VCC            | 3         | P9\_5, VDD\_5v            |
 | GND            | 4         | P9\_1, Ground             |
 
-![Backpack1](images/i2c_backpack.jpg)
-![Backpack2](images/i2c_enabled_lcd.jpg)
+![Backpack1](https://github.com/MilesBDyson/I2C-LCD/tree/master/images/i2c_backpack.jpg)
+![Backpack2](https://github.com/MilesBDyson/I2C-LCD/tree/master/images/i2c_enabled_lcd.jpg)
