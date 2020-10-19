@@ -1,1 +1,1 @@
-[[image/i2c_backpack.jpg]]
+[[image/16 pin-lcd-pinout.png]]
