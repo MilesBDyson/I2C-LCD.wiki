@@ -3,3 +3,4 @@ The I2C Backpack is capable of connecting to most any 16 pin LCD Display, It is 
 
 
 [[image/BBB-I2C-LCD.png]]
+[[image/BBB-I2C-LCD-PWM.png]]
